@@ -1,0 +1,130 @@
+Sistem Reservasi Restoran berbasis OOP
+TUGAS KELOMPOK Mata Kuliah Pemrograman Berorientasi
+Objek
+Dosen Pengampu : Nurul Ilmi, S.Kom., M.T. Oleh:
+(103062300031) Alfaizi Ahmad Zahran, (103062300008) Ahmad Fathi Yakan, (103062300026) Adar Sarx Christian Firdaus Junior
+PRODI S1 TEKNOLOGI INFORMASI FAKULTAS INFORMATIKA UNIVERSITAS TELKOM 2025
+
+BAB I PENDAHULUAN
+1.1 Latar Belakang
+Dalam dunia kuliner saat ini, pelayanan yang cepat dan teratur menjadi salah satu kunci utama untuk menarik dan mempertahankan pelanggan. Restoran tidak hanya perlu menyajikan makanan yang enak, tetapi juga harus memberikan pengalaman pelayanan yang nyaman dan efisien bagi setiap pengunjung. Salah satu bagian penting dalam pelayanan restoran adalah sistem reservasi meja yang membantu mengatur jadwal dan kapasitas tempat duduk pelanggan.
+Namun, masih banyak restoran yang menggunakan cara manual dalam mencatat reservasi, seperti menulis di buku atau melalui pesan singkat. Cara ini sering menimbulkan masalah seperti meja yang dipesan ganda (double-booking), kehilangan data pelanggan, atau jadwal reservasi yang tidak teratur. Hal ini dapat mengganggu operasional restoran dan menurunkan tingkat kepuasan pelanggan.
+Untuk mengatasi masalah tersebut, dibuatlah Sistem Reservasi Restoran Berbasis OOP Java yang dirancang untuk mengelola data reservasi secara otomatis dan terstruktur. Sistem ini menerapkan konsep Object-Oriented Programming (OOP) sehingga mudah dikembangkan dan dapat dikombinasikan dengan fitur lain, seperti pemesanan menu makanan dan pembayaran digital. Dengan adanya sistem ini, pengelolaan reservasi di restoran dapat dilakukan dengan lebih cepat, akurat, dan efisien.
+1.2 Rumusan Masalah
+Berdasarkan latar belakang yang telah dijelaskan, rumusan masalah dalam proyek ini adalah sebagai berikut: · Bagaimana cara mengelola data pelanggan, meja, dan menu secara efisien dalam
+sistem reservasi restoran? · Bagaimana penerapan konsep Object-Oriented Programming (OOP) dapat
+digunakan dalam membangun sistem reservasi restoran berbasis Java? · Bagaimana pembagian tanggung jawab pengembangan sistem dapat dilakukan
+secara efektif antar anggota kelompok agar setiap fitur dapat berfungsi dengan baik?
+1.3 Tujuan Project
+Tujuan dari proyek ini adalah untuk membuat sebuah aplikasi reservasi meja restoran berbasis OOP Java yang mudah digunakan oleh pengguna dan mampu meningkatkan efisiensi pengelolaan reservasi di restoran. Dalam proses pengembangannya, proyek ini menerapkan prinsip-prinsip utama Object-Oriented Programming, yaitu Abstraction, Encapsulation, Inheritance, dan Polymorphism, sehingga struktur program menjadi lebih terorganisir, modular, dan fleksibel untuk dikembangkan di masa depan.
+Selain itu, pembagian tugas dalam proyek dilakukan secara jelas antar anggota kelompok, di mana setiap anggota bertanggung jawab pada satu atau lebih fitur utama, termasuk pembuatan kelas dan implementasi logika program, bukan hanya pada tampilan antarmuka.
+
+1.4 Manfaat Project
+· Bagi pengguna: Mempermudah proses reservasi meja di restoran secara cepat, akurat, dan efisien, serta menghindari kesalahan seperti double-booking atau kehilangan data pelanggan.
+· Bagi pengembang: Memberikan pengalaman langsung dalam penerapan konsep OOP pada proyek nyata, meningkatkan kemampuan kolaborasi tim, serta pemahaman tentang pengembangan sistem berbasis Java yang terstruktur.
+
+BAB II DESKRIPSI APLIKASI
+2.1 Gambaran Umum Aplikasi
+Sistem Reservasi Restoran Berbasis OOP Java merupakan aplikasi yang dirancang untuk mempermudah proses pemesanan meja di restoran secara terstruktur dan efisien. Aplikasi ini memungkinkan pelanggan untuk melakukan reservasi dengan memilih jenis meja (Reguler atau VIP), menentukan waktu serta jumlah tamu, dan menambahkan pesanan menu makanan maupun minuman. Sistem juga dilengkapi dengan fitur pengecekan ketersediaan meja agar tidak terjadi tumpang tindih reservasi.
+Melalui penerapan konsep utama Object-Oriented Programming (OOP) seperti abstraction, inheritance, encapsulation, dan polymorphism, sistem ini memiliki struktur kode yang modular dan mudah dikembangkan. Dengan tujuh kelas utama yaitu Meja (abstract), MejaReguler, MejaVIP, Pelanggan, Reservasi, Restoran, dan Menu. Aplikasi ini mampu mengelola seluruh proses reservasi dengan baik, sekaligus memberikan gambaran nyata penerapan konsep OOP dalam pembuatan aplikasi dunia nyata.
+2.2 Penggunaan Utama Aplikasi
+Penggunaan utama aplikasi ini terdiri dari beberapa langkah inti yang menjadi alur operasional sistem:
+1. Input Data Pelanggan Pengguna memasukkan nama pelanggan yang ingin melakukan reservasi. Sistem akan menyimpan data ini dalam objek Pelanggan.
+2. Pemilihan Jenis Meja Pelanggan dapat memilih jenis meja yang diinginkan, yaitu MejaReguler (tanpa biaya tambahan) atau MejaVIP (dikenakan biaya reservasi tambahan).
+3. Menentukan Waktu dan Jumlah Orang Setelah memilih meja, pelanggan menentukan waktu reservasi dan jumlah tamu yang akan hadir. Sistem akan mengecek ketersediaan meja dengan kapasitas yang sesuai.
+4. Pemilihan Menu Setelah meja dan waktu ditentukan, pelanggan dapat memilih menu makanan dan minuman yang tersedia di restoran. · Sistem akan menampilkan daftar Menu (makanan, minuman, atau dessert) yang tersimpan di dalam objek Restoran. · Pelanggan dapat memilih satu atau beberapa item menu, dan setiap pesanan akan disimpan ke dalam daftar pesanan di objek Reservasi. · Total biaya reservasi akan dihitung berdasarkan biaya meja dan total harga menu yang dipesan.
+5. Proses Reservasi Sistem akan membuat objek Reservasi yang menghubungkan pelanggan, meja, dan waktu. Data ini disimpan dalam daftar reservasi di dalam objek Restoran.
+6. Menampilkan Data Reservasi Pengguna dapat melihat semua reservasi yang telah dibuat, termasuk nama pelanggan, nomor meja, jenis meja, waktu reservasi, daftar menu yang dipesan, dan serta total biaya.
+
+2.3 Daftar Fitur dan Pembagian Tugas
+
+Berikut Fitur dan Pembagian Tugas tiap anggota kelompok
+
+No Nama Fitur
+
+Deskripsi
+
+PIC (Anggota)
+
+1 Input Data Pelanggan 2 Pemilihan Jenis Meja 3 Penjadwalan Reservasi 4 Cek Ketersediaan Meja 5 Menampilkan Daftar Reservasi 6 Pengelolaan Menu Restoran
+
+Menerima nama dan kontak pelanggan yang akan melakukan reservasi. Memungkinkan pelanggan memilih jenis meja, yaitu Meja Reguler atau Meja VIP. Mengatur waktu reservasi dan jumlah orang yang akan hadir, serta menyesuaikan dengan kapasitas meja. Mengecek apakah meja yang dipilih masih tersedia pada waktu tertentu (tidak double booking). Menampilkan semua data reservasi yang sudah dibuat, termasuk nama pelanggan, meja, waktu, dan biaya. Menampilkan daftar makanan dan minuman yang tersedia, serta menghubungkan pesanan menu ke dalam reservasi pelanggan
+
+Adar Adar Alfaizi Yakan Yakan Alfaizi
+
+2.4 Daftar Class dan Deskripsi
+
+Class Meja
+
+Tipe Abstract Class
+
+MejaReguler MejaVIP Pelanggan Reservasi Restoran Menu
+
+Subclass dari Meja Subclass dari Meja Class Class Class Class
+
+Deskripsi
+Blueprint meja restoran yang berisi atribut umum seperti nomor meja dan kapasitas, serta method abstrak untuk menghitung biaya reservasi. Meja standar tanpa biaya tambahan reservasi, digunakan untuk pelanggan umum. Meja khusus dengan layanan tambahan dan biaya reservasi lebih tinggi dibanding meja reguler. Menyimpan data pelanggan yang melakukan reservasi, seperti nama dan kontak. Menghubungkan objek Pelanggan, Meja, Menu, dan Waktu reservasi dalam satu data transaksi reservasi. Mengelola daftar meja, daftar menu, serta data reservasi yang dilakukan oleh pelanggan. Menyimpan informasi tentang makanan dan minuman yang tersedia di restoran, termasuk nama menu, kategori, harga, dan deskripsi menu.
+
+BAB III PERANCANGAN SISTEM 3.1 Class Diagram
+3.2 Rancangan Atribut
+1. Meja (Abstract) Attributes: - nomorMeja : int (private) - kapasitas : int (private) Methods: + getNomorMeja() : int + getKapasitas() : int + getBiayaReservasi() : int (abstract)
+2. MejaReguler (Subclass) Inherits: Meja Attributes: (tidak ada atribut tambahan) Methods: + getBiayaReservasi() : int  return 0
+3. MejaVIP (Subclass) Inherits: Meja Attributes: - biayaTambahanReservasi : int (private) Methods:
+
++ getBiayaReservasi() : int  return biayaTambahanReservasi + getBiayaTambahanReservasi() : int
+4. Pelanggan Attributes: - nama : String (private) - kontak : String (private)
+Methods: + getNama() : String + getKontak() : String
+5. Menu Attributes: - namaMenu : String (private) - kategori : String (private) - harga : double (private) - deskripsi : String (private)
+Methods: + getNamaMenu() : String + getKategori() : String + getHarga() : double + getDeskripsi() : String + setNamaMenu(namaMenu : String) : void + setKategori(kategori : String) : void + setHarga(harga : double) : void + setDeskripsi(deskripsi : String) : void
+6. Reservasi Attributes: - pelanggan : Pelanggan (private) - meja : Meja (private) - waktuReservasi : String (private) - jumlahOrang : int (private)
+Methods: + getInfoReservasi() : String
+7. Restoran Attributes: - daftarMeja : ArrayList<Meja> (private) - daftarReservasi : ArrayList<Reservasi> (private)
+Methods: + tambahMeja(meja : Meja) : void + tambahReservasi(reservasi : Reservasi) : void + cekKetersediaan(meja : Meja, waktu : String) : boolean + getDaftarReservasi() : ArrayList<Reservasi>
+
+BAB IV RANCANGAN FITUR DAN PEMBAGIAN TUGAS
+4.1 Rancangan Fitur
+1. Manajemen Data Meja Fitur ini mengatur data seluruh meja yang tersedia di restoran, baik tipe Reguler maupun VIP. Setiap meja memiliki atribut seperti nomor meja dan kapasitas. Sistem juga membedakan antara meja reguler (tanpa biaya tambahan) dan meja VIP (dengan biaya reservasi khusus). Fitur ini dibuat menggunakan konsep abstraction dan inheritance, di mana Meja menjadi superclass abstract yang diturunkan oleh MejaReguler dan MejaVIP. Class terkait: · Meja (abstract) · MejaReguler · MejaVIP Penanggung jawab: [Adar]
+2. Manajemen Data Pelanggan Fitur ini mengelola data pelanggan yang melakukan reservasi. Informasi yang disimpan meliputi nama pelanggan dan kontak yang bisa dihubungi. Data pelanggan di-enkapsulasi dengan atribut privat serta diakses melalui getter dan setter untuk menjaga keamanan data. Class terkait: · Pelanggan Penanggung jawab: [Adar]
+3. Pembuatan dan Penyimpanan Reservasi Fitur ini berfungsi untuk membuat objek reservasi baru berdasarkan data pelanggan, jenis meja yang dipilih, waktu reservasi, dan jumlah orang. Setiap reservasi disimpan sebagai objek Reservasi yang berelasi dengan Pelanggan dan Meja. Fitur ini juga dapat menampilkan informasi lengkap mengenai reservasi yang sudah dibuat. Class terkait: · Reservasi Penanggung jawab: [Alfaizi]
+4. Pengecekan Ketersediaan Meja Fitur ini memastikan bahwa meja yang dipilih pelanggan masih tersedia pada waktu reservasi yang diinginkan. Jika meja sudah dipesan untuk waktu tertentu, sistem akan memberikan notifikasi bahwa meja tidak tersedia dan menyarankan meja lain yang kosong. Fitur ini menjadi bagian penting dari kelas Restoran, yang berfungsi sebagai pengelola seluruh daftar meja dan reservasi. Class terkait: · Restoran Penanggung jawab: [Yakan]
+5. Menampilkan Daftar Reservasi Fitur ini menampilkan seluruh daftar reservasi yang telah dibuat dalam sistem. Data yang ditampilkan mencakup nama pelanggan, nomor meja, jenis meja, waktu
+
+reservasi, dan total biaya reservasi. Fitur ini digunakan oleh pihak restoran untuk melihat jadwal reservasi harian. Class terkait: · Restoran · Reservasi Penanggung jawab: [Yakan]
+6. Menampilkan Daftar Reservasi Fitur ini digunakan untuk menampilkan dan mengelola daftar makanan dan minuman yang tersedia di restoran. Data menu mencakup nama makanan/minuman, kategori, harga, dan deskripsi. Pelanggan dapat memilih beberapa menu saat melakukan reservasi, dan pesanan tersebut akan tersimpan di dalam objek Reservasi. Total biaya akhir akan dihitung berdasarkan biaya meja ditambah total harga menu yang dipilih. Class terkait: · Menu · Restoran · Reservasi Penanggung jawab: [Alfaizi]
+4.2 TimeLine Pengerjaan
+
+Minggu
+
+Aktivitas
+
+7
+
+Penyusunan ide, pembagian tugas anggota, serta pembuatan class diagram
+
+awal untuk sistem reservasi restoran.
+
+8
+
+Implementasi class dasar seperti Meja, Pelanggan, Reservasi, Restoran, dan
+
+Menu.
+
+9
+
+Implementasi fitur utama sistem, meliputi input pelanggan, pemilihan meja,
+
+penjadwalan reservasi, pengecekan ketersediaan, dan pengelolaan menu.
+
+10 Pengujian sistem (testing) untuk memastikan seluruh fitur berjalan sesuai
+
+rencana, diikuti dengan revisi kode dan perbaikan bug.
+
+11 Finalisasi laporan proyek, penyusunan presentasi, dan persiapan untuk demo
+
+hasil aplikasi.
+
+BAB V KESIMPULAN
+Sistem Reservasi Restoran Berbasis OOP Java berhasil menerapkan konsep utama pemrograman berorientasi objek seperti abstraction, inheritance, encapsulation, dan polymorphism secara efektif. Aplikasi ini mempermudah proses reservasi meja di restoran dengan menyediakan fitur pengelolaan data pelanggan, pemilihan jenis meja, penjadwalan reservasi, pengecekan ketersediaan meja, serta pengelolaan menu makanan dan minuman.
+Melalui rancangan tujuh kelas utama, yaitu Meja (abstract), MejaReguler, MejaVIP, Pelanggan, Reservasi, Restoran, dan Menu, sistem ini memiliki struktur yang modular, terorganisir, serta mudah dikembangkan. Secara keseluruhan, proyek ini telah mencapai tujuannya dalam menciptakan aplikasi reservasi restoran yang fungsional, efisien, dan sesuai dengan prinsip-prinsip OOP.
+
+
